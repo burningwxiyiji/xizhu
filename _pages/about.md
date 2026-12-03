@@ -14,7 +14,10 @@ redirect_from:
     <h1>Xizhu Zeng</h1>
     <p class="intro">I study how AI reshapes normative knowledge and the agency of individuals, organizations, and sociotechnical systems.</p>
   </div>
-  <img class="portrait" src="{{ '/images/proprait2.png' | relative_url }}" alt="Portrait of Xizhu Zeng" width="160" height="190">
+  <div class="profile-contact">
+    <img class="portrait" src="{{ '/images/xizhu-zeng-portrait.jpg' | relative_url }}" alt="Portrait of Xizhu Zeng" width="180" height="240">
+    <a class="profile-email" href="mailto:{{ site.author.email }}"><span class="email-label">Gmail</span>{{ site.author.email }}</a>
+  </div>
   <div class="hero-detail home-copy">
     <p>My central question is when greater access to knowledge translates into collective influence and institutional recognition. I approach this through the sociology of knowledge, organizations, and technology.</p>
     <div class="link-row"><a href="{{ '/research/' | relative_url }}">Explore my research</a><a href="{{ '/files/cv2026Xizhu.pdf' | relative_url }}">Download CV</a><a href="mailto:xizhuceng@gmail.com">Get in touch</a></div>

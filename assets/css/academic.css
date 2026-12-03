@@ -34,10 +34,13 @@ p { margin:0 0 1.2rem; }
 .prose table { display:block; overflow-x:auto; border-collapse:collapse; max-width:100%; }
 .prose th,.prose td { padding:.6rem; border:1px solid var(--line); text-align:left; }
 .eyebrow { color:var(--accent); font-size:.82rem; letter-spacing:.09em; text-transform:uppercase; margin:0 0 1rem; font-weight:600; }
-.hero { display:grid; grid-template-columns:minmax(0,1fr) 160px; column-gap:3.5rem; row-gap:1.3rem; align-items:start; padding:.75rem 0 2.6rem; }
+.hero { display:grid; grid-template-columns:minmax(0,1fr) 210px; column-gap:3.5rem; row-gap:1.3rem; align-items:start; padding:.75rem 0 2.6rem; }
 .hero h1 { font-size:3.45rem; margin:.4rem 0 1rem; }
 .hero .intro { font-size:1.22rem; line-height:1.65; max-width:620px; }
-.portrait { width:160px; height:190px; object-fit:cover; border-radius:4px; margin-top:2.2rem; }
+.profile-contact { margin-top:2.2rem; text-align:center; min-width:0; }
+.portrait { display:block; width:180px; height:240px; object-fit:cover; object-position:center 35%; border-radius:4px; margin:0 auto; }
+.profile-email { display:block; margin-top:.8rem; font-size:.85rem; overflow-wrap:anywhere; }
+.email-label { display:block; color:var(--muted); font-size:.82rem; margin-bottom:.15rem; }
 .link-row { display:flex; flex-wrap:wrap; gap:.6rem 1.5rem; margin:1.5rem 0 0; font-size:.9rem; }
 .section { padding:2.1rem 0; border-top:1px solid var(--line); }
 .section h2 { margin:0 0 1.2rem; }
@@ -74,15 +77,16 @@ p { margin:0 0 1.2rem; }
  .site-header { margin:0 1.25rem; padding:1.1rem 0; flex-direction:column; align-items:flex-start; gap:.55rem; }
  .site-header nav { gap:1.5rem; }
  main { padding:2.3rem 1.25rem 3rem; }
- .hero { grid-template-columns:minmax(0,1fr) 90px; gap:1rem; padding-top:0; padding-bottom:1.8rem; }
+ .hero { grid-template-columns: minmax(0,1fr) 170px; gap:1rem; padding-top:0; padding-bottom:1.8rem; }
  .hero h1 { font-size:2.6rem; }
  .hero .intro { font-size:1.1rem; }
- .portrait { width:90px; height:110px; margin-top:2.6rem; }
+ .profile-contact { margin-top:2.6rem; }
+ .portrait { width:140px; height:187px; }
  .hero .hero-detail { grid-column:1 / -1; }
  .project { grid-template-columns:1fr; gap:.4rem; margin:1.5rem 0; }
  h1 { font-size:2.2rem; }
  .site-footer { margin:0 1.25rem; }
 }
-@media (max-width:400px) { .hero { grid-template-columns:1fr; } .portrait { grid-row:1; margin:0 0 .4rem; } .site-header nav { gap:1.2rem; } }
+@media (max-width:540px) { .hero { grid-template-columns:1fr; } .profile-contact { grid-row:1; margin:0 0 .8rem; justify-self:start; } .portrait { margin:0; } .profile-email { text-align:left; } .site-header nav { gap:1.2rem; } }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 @media print { .site-header,.site-footer,.skip-link,.back-link { display:none; } main { padding:0; } a { color:inherit; } }
