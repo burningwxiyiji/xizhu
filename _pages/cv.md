@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: academic
 title: "CV"
 permalink: /cv/
 author_profile: true

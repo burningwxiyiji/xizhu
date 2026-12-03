@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% unless page.home %}{{ page.title | escape }} — {% endunless %}{{ site.title | escape }}</title>
+  {% assign summary = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
+  <meta name="description" content="{{ summary | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ summary | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.writing %}article{% else %}website{% endif %}">
+  <meta property="og:image" content="{{ '/images/proprait2.png' | absolute_url }}">
+  <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
+  <link rel="alternate" type="application/atom+xml" title="Xizhu Zeng — Writing" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="{{ '/' | relative_url }}">Xizhu Zeng</a>
+    <nav aria-label="Main navigation">
+      {% for item in site.data.navigation.main %}
+      <a href="{{ item.url | relative_url }}" {% if page.url == item.url or page.writing and item.url == '/writing/' %}aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main id="main" class="{% if page.home %}home{% else %}interior{% endif %}" tabindex="-1">
+    {% unless page.home %}
+    <header class="page-heading">
+      {% if page.writing %}<a class="back-link" href="{{ '/writing/' | relative_url }}">All writing</a>{% else %}<p class="eyebrow">Xizhu Zeng / {{ page.title }}</p>{% endif %}
+      <h1>{{ page.title }}</h1>
+      {% if page.description %}<p class="dek">{{ page.description }}</p>{% endif %}
+      {% if page.writing %}
+      <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>{% if page.kind %}<span>{{ page.kind }}</span>{% endif %}{% if page.modified %}<span>Updated <time datetime="{{ page.modified | date_to_xmlschema }}">{{ page.modified | date: '%B %-d, %Y' }}</time></span>{% endif %}</p>
+      {% if page.status %}<p class="note-status">{{ page.status }}</p>{% endif %}
+      {% endif %}
+    </header>
+    {% endunless %}
+    <div class="prose">{{ content }}</div>
+    {% if page.writing %}<footer class="article-footer"><p>Written by Xizhu Zeng.</p><a href="mailto:{{ site.author.email }}">Discuss this piece by email</a></footer>{% endif %}
+  </main>
+  <footer class="site-footer">
+    <div><span>© {{ site.time | date: '%Y' }} Xizhu Zeng</span><a href="mailto:{{ site.author.email }}">Email</a><a href="https://github.com/{{ site.author.github }}">GitHub</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></div>
+    <p>Built with Jekyll. Based on <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a>.</p>
+  </footer>
+</body>
+</html>
