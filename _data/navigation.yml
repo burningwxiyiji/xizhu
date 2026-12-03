@@ -1,12 +1,7 @@
-# main links links
 main:
+  - title: "About"
+    url: /
+  - title: "Research"
+    url: /research/
   - title: "CV"
     url: /cv/
-    url: /files/CV2025(1).pdf
-    
-  - title: "Publications"
-    url: /publications/
- 
-  - title: "Portfolio"
-    url: /portfolio/
-         

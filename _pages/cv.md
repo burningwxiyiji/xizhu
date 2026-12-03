@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: single
 title: "CV"
 permalink: /cv/
 author_profile: true
@@ -7,58 +7,53 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+[Download CV (PDF)]({{ '/files/cv2026Xizhu.pdf' | relative_url }})
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * Github University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**East China University of Science and Technology** · 2022–2025<br>
+Master of Laws in Sociology · GPA: 90.47/100 · Rank: 1/34<br>
+Thesis: *How Texts Act: Textual Accumulation and Its Mechanisms*
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+**Xiangtan University** · 2018–2022<br>
+Bachelor of Laws in Sociology · GPA: 3.66/4.00 · Rank: 2/35<br>
+Thesis: *Local Practices and Organizational Logics in the Digitalization of Grassroots Governance* · Outstanding Bachelor's Thesis Award
 
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Research experience
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+- **Research collaborator**, Bilibili Weekly Picks and @Grok on X · 2026
+- **Research assistant**, Associative Creativity Project, School of Psychology, Shanghai Jiao Tong University · 2026
+- **Research assistant**, Gig Labor Research, National Philosophy and Social Science Project · 2025
+- **Project lead**, Textual Accumulation and Its Mechanisms · 2024
+- **Project lead**, Local Practices and Organizational Logics of Digitalization · 2023
+
+[Project descriptions and conference presentations]({{ '/research/' | relative_url }})
+
+## Industry and project experience
+
+**Area Expert — Social Science & Creative Writing** · ByteDance projects · 2026<br>
+Designed domain-specific tasks and evaluated model responses, contributing to LLM alignment and quality review.
+
+**Project Manager** · CXA Employee Welfare Company · 2026
+
+**Communications Intern** · Luohan Academy (Alibaba Initiative) · 2025
+
+**Assistant Consulting Analyst** · CIIC Consulting · 2025
+
+## Methods and tools
+
+Fieldwork, semi-structured interviews, survey analysis, agent-based modeling, and computational social science. Programming and statistical tools: Python, R, Stata, and SPSS. Experiment platform: Credamo.
+
+## Selected training
+
+- Summer School in Advanced Social Research Methods (Advanced Course), NYU Shanghai CASER · July 2024
+- Using LLM in Social Science Advanced Workshop, University of Michigan and ECUST · June 2024
+
+## Teaching
+
+- Teaching Assistant, *Introduction to Social Research Methods*, ECUST · July 2023
+- Instructor, *Media Theory*, Project Nous, Mianyang Camp · November 2022
+
+## Selected honors
+
+Outstanding Graduate, ECUST (2025); First-Class Academic Scholarship, ECUST (2023); Outstanding Graduate and Outstanding Bachelor's Thesis, Xiangtan University (2022).

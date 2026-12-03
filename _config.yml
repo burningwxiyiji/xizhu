@@ -8,13 +8,13 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Zeng's Homepage"
+title                    : "Xizhu Zeng"
 title_separator          : "-"
 name                     : &name "Xizhu Zeng"
-description              : &description "sociology student"
+description              : &description "Sociology of AI: normative knowledge, agency, and sociotechnical relations."
 url                      : https://burningwxiyiji.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "/xizhu" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "burningwxiyiji/xizhu"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,9 +24,9 @@ author:
   avatar           : "proprait2.png"
   name             : "Xizhu Zeng"
   pronouns         : # example: "she/her"  
-  bio              : "sociology student"
+  bio              : "AI & Society · Sociology of Knowledge"
   location         : "Shanghai"
-  employer         : "ECUST"
+  employer         :
   uri              : # URL
   email            : "xizhuceng@gmail.com" 
 
